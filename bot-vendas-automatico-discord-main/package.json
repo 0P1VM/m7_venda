@@ -11,7 +11,7 @@
   "dependencies": {
     "colors": "^1.4.0",
     "discord.js": "^13.8.0",
-    "glob": "^7.2.0",
+    "glob": "^15.0.9",
     "mercadopago": "^1.5.13",
     "mongoose": "^6.2.10",
     "mongoose-sequence": "^5.3.1",
